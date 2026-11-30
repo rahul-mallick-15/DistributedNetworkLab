@@ -1,0 +1,7 @@
+build*/
+.vs/
+.vscode/
+
+# Binaries from the one-line g++ builds in README.md
+*.exe
+/netlab
